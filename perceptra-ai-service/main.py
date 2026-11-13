@@ -74,6 +74,8 @@ class InferenceEngine:
         # Allow stream_url override from control route
         if stream_url:
             import os
+import utils.transport
+import utils.session
             os.environ["STREAM_URL"] = stream_url
 
         self._loop   = asyncio.get_event_loop()
